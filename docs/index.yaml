@@ -991,6 +991,26 @@ entries:
     version: 1.0.0
   aerospike-kafka-outbound:
   - apiVersion: v2
+    appVersion: 6.0.8
+    created: "2026-12-18T14:42:19.457461899+05:30"
+    description: A Helm chart for Aerospike Connect for Kafka - Outbound
+    digest: 00b7b16589728078ce1f63ba1fdf4955bf746a2b806bc027a7bf26c60861cc5b
+    icon: https://avatars0.githubusercontent.com/u/2214313?s=200&v=4
+    keywords:
+    - Aerospike
+    - Connector
+    - Kafka
+    - Outbound
+    - Source
+    maintainers:
+    - email: developers@aerospike.com
+      name: Aerospike
+    name: aerospike-kafka-outbound
+    type: application
+    urls:
+    - https://aerospike.github.io/helm-charts/aerospike-kafka-outbound-6.0.8.tgz
+    version: 6.0.8
+  - apiVersion: v2
     appVersion: 6.0.7
     created: "2026-11-20T13:03:02.304207591+05:30"
     description: A Helm chart for Aerospike Connect for Kafka - Outbound
@@ -1772,4 +1792,4 @@ entries:
     urls:
     - https://aerospike.github.io/helm-charts/aerospike-xdr-proxy-3.2.14.tgz
     version: 3.2.14
-generated: "2026-11-20T13:03:02.298608184+05:30"
+generated: "2026-12-18T14:42:19.456096496+05:30"
